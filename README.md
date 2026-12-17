@@ -1,23 +1,23 @@
 # Módulo de registro para eventos
 
-En una feria o evento grande, la entrada es el primer cuello de botella: filas largas, listas en papel o en Excel que nadie puede actualizar a la vez, y personal que no sabe si un invitado ya ingresó. Este módulo nace de resolver ese problema en eventos reales.
+En ferias y eventos masivos, el ingreso suele ser el primer punto de congestión: colas largas, listas impresas o en Excel que no pueden editarse entre varios, y un equipo que no tiene claro quién ya entró. Este módulo surgió para resolver exactamente eso en eventos reales.
 
-Es una plataforma web para que el equipo de un evento **registre a los asistentes de forma rápida y ordenada**, aunque haya varias personas atendiendo al mismo tiempo y cientos de invitados llegando a la vez.
+Se trata de una plataforma web con la que el personal de un evento **acredita a los asistentes de manera ágil y organizada**, incluso con varios puntos de atención en simultáneo y cientos de personas llegando juntas.
 
-## Qué permite
+## Funciones
 
-- **Cargar la lista de invitados desde Excel** y exportar los resultados al terminar.
-- **Buscar y registrar** a cada asistente en segundos, distinguiendo tipos de invitado (por ejemplo, estándar y VIP).
-- **Ver todo actualizado al instante** en todos los puntos de registro: si un compañero registra a alguien, tú lo ves de inmediato.
-- **Roles para el personal**: cada persona ve y hace solo lo que le corresponde.
-- **Imprimir credenciales o diplomas** con un diseño que se puede adaptar a cada evento.
+- **Importar la lista de invitados desde Excel** y descargar el resultado al cierre.
+- **Encontrar y acreditar** a cualquier asistente en segundos, diferenciando categorías como estándar y VIP.
+- **Mantener todo sincronizado** entre los puntos de registro: lo que registra un compañero aparece al momento en las demás pantallas.
+- **Asignar roles al personal** para que cada uno acceda solo a lo que necesita.
+- **Imprimir credenciales o diplomas** con un diseño ajustable según el evento.
 
-## De dónde viene
+## Origen
 
-Está basado en las plataformas que desarrollé desde cero para las participaciones de **Tupaq Producciones** en ferias de **Sodimac**, donde se usaron en vivo para gestionar invitados, ordenar la base de datos y automatizar la impresión durante el evento.
+Parte de las plataformas que construí desde cero para **Tupaq Producciones** en las ferias de **Sodimac**. Allí se usaron durante el evento para administrar a los invitados, mantener ordenada la base de datos y automatizar la impresión.
 
-## Hecho con
+## Tecnologías
 
 React · Node.js · PostgreSQL · sincronización en tiempo real.
 
-> 🚧 El código se está preparando para publicarse aquí. Por ahora, este repositorio documenta el proyecto.
+> El código está en preparación para publicarse. Mientras tanto, este repositorio describe el proyecto.
